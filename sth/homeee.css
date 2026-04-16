@@ -1,0 +1,178 @@
+body {
+    background-color: hsl(243, 96%, 9%);
+    font-family: Arial;
+    height: 100vh;
+}
+
+/* the header */
+.logo {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.drop button {
+    background: hsl(243, 27%, 20%);
+    color: white;
+    word-spacing: 5px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: rgba(30, 30, 30, 0.95);
+    backdrop-filter: blur(10px);
+    width: 220px;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+.down {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: right;
+    text-align: right;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    gap: 10px;
+}
+
+/* the writeup and search styling */
+#how {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* seacrh styling */
+.search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 13px;
+}
+
+#text {
+    justify-content: center;
+    padding: 16px;
+    background: hsl(243, 23%, 24%);
+    color: white;
+    border-radius: 13px;
+    width: 400px;
+}
+
+#btn {
+    background: hsl(233, 67%, 56%);
+    color: white;
+    padding: 14px;
+    margin-left: 10px;
+    border-radius: 13px;
+}
+
+/* the weather styling */
+.berlin {
+    border: 30px;
+    color: white;
+    background-image: url(./assets/images/bg-today-large.svg);
+    background-repeat: no-repeat;
+    padding-left: 30px;
+    padding-bottom: 20px;
+    padding-top: 50px;
+    margin-right: 30px;
+    margin-top: 30px;
+    width: 640px;
+    margin-left: 50px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+#sun {
+    display: flex;
+}
+
+.wet {
+    display: flex;
+    margin-top: -90px;
+}
+
+#feel {
+    border: 2px solid hsl(243, 23%, 24%);
+    background: hsl(243, 23%, 24%);
+    color: white;
+    padding: 30px;
+    margin-left: 50px;
+    padding-bottom: 70px;
+    border-radius: 20px;
+}
+
+#humid {
+    border: 2px solid hsl(243, 23%, 24%);
+    background: hsl(243, 23%, 24%);
+    color: white;
+    padding: 30px;
+    margin-left: 30px;
+    padding-bottom: 70px;
+    border-radius: 20px;
+}
+
+#wind {
+    border: 2px solid hsl(243, 23%, 24%);
+    background: hsl(243, 23%, 24%);
+    color: white;
+    padding: 30px;
+    margin-left: 30px;
+    padding-bottom: 70px;
+    border-radius: 20px;
+}
+
+#precipe {
+    border: 2px solid hsl(243, 23%, 24%);
+    background: hsl(243, 23%, 24%);
+    color: white;
+    padding: 30px;
+    margin-left: 30px;
+    padding-bottom: 70px;
+    border-radius: 20px;
+}
+
+/* Daily forcast styling */
+.daily {
+    color: white;
+    padding-left: 50px;
+}
+
+.tues {
+    border: 2px solid;
+    border-radius: 20px;
+    background: hsl(243, 23%, 30%);
+    width: 150px;
+    margin-left: 50px;
+}
+
+#tue {
+    color: white;
+    text-indent: 54px;
+}
+
+#rain {
+    width: 150px;
+    height: 150px;
+    padding-bottom: 20px;
+}
